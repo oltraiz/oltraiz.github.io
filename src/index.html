@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>oltraiz</title>
+  <style>
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      color: #171715;
+      background: #faf9f6;
+    }
+    h1 {
+      margin: 0;
+      font: 600 clamp(2.6rem, 12vw, 8rem) / 1 ui-monospace, Menlo, Consolas, monospace;
+      letter-spacing: -0.04em;
+      white-space: pre;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 aria-label="oltraiz"><span id="wordmark" aria-hidden="true">oltraiz</span></h1>
+  </main>
+  <script>
+    (() => {
+      const wordmark = document.querySelector('#wordmark');
+      const name = wordmark.textContent;
+      const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      if (motion.matches) return;
+
+      const alphabet = 'abcdefghijklmnopqrstuvwxyz';
+      const step = 105;
+      const scrambleFor = 290;
+      const refresh = 42;
+      let start = null;
+      let previousTick = -1;
+      wordmark.textContent = ' '.repeat(name.length);
+
+      function draw(now) {
+        if (start === null) start = now;
+        const elapsed = now - start;
+        if (motion.matches || elapsed >= (name.length - 1) * step + scrambleFor) {
+          wordmark.textContent = name;
+          return;
+        }
+        const tick = Math.floor(elapsed / refresh);
+        if (tick !== previousTick) {
+          previousTick = tick;
+          wordmark.textContent = Array.from(name, (letter, index) => {
+            const age = elapsed - index * step;
+            if (age < 0) return ' ';
+            if (age >= scrambleFor) return letter;
+            const choices = alphabet.replace(letter, '');
+            return choices[Math.floor(Math.random() * choices.length)];
+          }).join('');
+        }
+        requestAnimationFrame(draw);
+      }
+      requestAnimationFrame(draw);
+    })();
+  </script>
+</body>
+</html>
