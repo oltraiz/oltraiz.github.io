@@ -20,11 +20,12 @@
       letter-spacing: -0.04em;
       white-space: pre;
     }
+    #accent { color: #315BC6; }
   </style>
 </head>
 <body>
   <main>
-    <h1 aria-label="oltraiz"><span id="wordmark" aria-hidden="true">oltraiz</span></h1>
+    <h1 aria-label="oltraiz"><span id="wordmark" aria-hidden="true">oltr<span id="accent">aiz</span></span></h1>
   </main>
   <script>
     (() => {
@@ -33,31 +34,40 @@
       const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
       if (motion.matches) return;
 
+      const prefix = wordmark.firstChild;
+      const accent = document.querySelector('#accent');
+      const split = prefix.length;
+
+      function render(text) {
+        prefix.data = text.slice(0, split);
+        accent.textContent = text.slice(split);
+      }
+
       const alphabet = 'abcdefghijklmnopqrstuvwxyz';
       const step = 105;
       const scrambleFor = 290;
       const refresh = 42;
       let start = null;
       let previousTick = -1;
-      wordmark.textContent = ' '.repeat(name.length);
+      render(' '.repeat(name.length));
 
       function draw(now) {
         if (start === null) start = now;
         const elapsed = now - start;
         if (motion.matches || elapsed >= (name.length - 1) * step + scrambleFor) {
-          wordmark.textContent = name;
+          render(name);
           return;
         }
         const tick = Math.floor(elapsed / refresh);
         if (tick !== previousTick) {
           previousTick = tick;
-          wordmark.textContent = Array.from(name, (letter, index) => {
+          render(Array.from(name, (letter, index) => {
             const age = elapsed - index * step;
             if (age < 0) return ' ';
             if (age >= scrambleFor) return letter;
             const choices = alphabet.replace(letter, '');
             return choices[Math.floor(Math.random() * choices.length)];
-          }).join('');
+          }).join(''));
         }
         requestAnimationFrame(draw);
       }
