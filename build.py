@@ -63,9 +63,10 @@ def generate():
         ("white", "#ffffff", "#829ff0"),
         ("black", "#000000", "#5579e9"),
     ):
-        yield DOCS / f"assets/img/logo-{variant}.svg", render(
-            logo, dict(values, ink=ink, accent=accent)
-        )
+        svg = render(logo, dict(values, ink=ink, accent=accent))
+        if variant == "white":
+            values["logo_version"] = hashlib.sha256(svg.encode()).hexdigest()[:8]
+        yield DOCS / f"assets/img/logo-{variant}.svg", svg
     # Keep legacy product URLs working in both languages.
     redirect = read(parts / "redirect.html")
     for prefix, lang in (("", "ja"), ("en/", "en")):
