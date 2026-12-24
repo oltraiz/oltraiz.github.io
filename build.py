@@ -90,7 +90,7 @@ def generate():
         for key in ("news", "about", "services"):
             current = route == f"pages/{key}/"
             context["active_" + key] = ' class="cur" aria-current="page"' if current else ""
-        for part in ("header", "footer"):
+        for part in ("header", "footer", "cta"):
             template = read(parts / f"{part}.{lang}.html").rstrip()
             template = re.sub(r"{{base}}(pages/\w+/)", lambda m: link(home + m[1]), template)
             context[part] = render(template, context)

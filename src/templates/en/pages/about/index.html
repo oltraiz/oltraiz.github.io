@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="description" content="Company profile, business and leadership of {{brand}} Inc.">
+<meta name="description" content="Learn about {{brand}}, how we changed our own work and how we help other organizations do the same.">
 <meta name="theme-color" content="#051C2C">
 
 <link rel="canonical" href="https://www.oltraiz.com/en/pages/about/">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="{{brand}}">
 <meta property="og:url" content="https://www.oltraiz.com/en/pages/about/">
 <meta property="og:image" content="https://www.oltraiz.com/assets/img/og.jpg">
-<meta property="og:description" content="Company profile, business and leadership of {{brand}} Inc.">
+<meta property="og:description" content="Learn about {{brand}}, how we changed our own work and how we help other organizations do the same.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../../assets/icons/favicon.ico" sizes="32x32">
@@ -38,8 +38,8 @@
   <div class="wrap">
     <div class="crumb"><a href="../../">Home</a> ／ Company</div>
     <div class="eyebrow">Company</div>
-    <h1 class="h1">A team of <br>AI practitioners.</h1>
-    <p class="lead">Not just drawing the plan, and not just building it, but using AI to actually change the business. With development speed and a hands-on approach, we bring strategy and implementation together to make your AI initiatives succeed.</p>
+    <h1 class="h1">We started by changing<br>how we work.</h1>
+    <p class="lead">Before each meeting, we used to search for documents and explain past decisions all over again. Now AI reviews earlier discussions and identifies open questions. That gives us more time to listen to clients and think through decisions together. We want every organization to have that opportunity.</p>
   </div>
 </div>
 
@@ -50,7 +50,7 @@
       <div><dt>Company</dt><dd>{{brand}} Inc.</dd></div>
       <div><dt>Representative Director</dt><dd>{{director}}</dd></div>
       <div><dt>Established</dt><dd>{{date_en}}</dd></div>
-      <div><dt>Business</dt><dd>Business transformation / AI product development and deployment</dd></div>
+      <div><dt>Business</dt><dd>AI-native work design and AI product development and deployment</dd></div>
 
       <div><dt>Address</dt><dd>{{address_en}} {{postal}}, Japan</dd></div>
     </dl>
@@ -61,11 +61,11 @@
   <div class="wrap">
     <div class="sec-head">
       <div><div class="eyebrow">Business</div><h2 class="h2">What we do</h2></div>
-      <p>We provide professional services in consulting and development.</p>
+      <p>Every {{brand}} AI consultant is also an AI engineer. The person who asks your experts how they reach a decision is the same person who builds that reasoning into the AI.</p>
     </div>
     <div class="biz biz2">
-      <a href="../services/#consulting" class="biz-card"><div class="k">CONSULTING</div><h3 class="h3">AI Strategy Consulting</h3><p>Overall design for AI-driven transformation, guardrail design, and AI talent and organization design.</p><span class="more">Learn more <span class="arw">→</span></span></a>
-      <a href="../services/#engineering" class="biz-card"><div class="k">ENGINEERING</div><h3 class="h3">AI Agent Development</h3><p>From full-custom development and rapid low-code builds to integration with core systems.</p><span class="more">Learn more <span class="arw">→</span></span></a>
+      <a href="../services/#consulting" class="biz-card"><div class="k">CONSULTING</div><h3 class="h3">Business Transformation</h3><p>We walk through real assignments to identify decisions people should make and tasks AI can handle.</p><span class="more">Learn more <span class="arw">→</span></span></a>
+      <a href="../services/#engineering" class="biz-card"><div class="k">ENGINEERING</div><h3 class="h3">AI Product Development and Deployment</h3><p>We translate expert reasoning into steps AI can follow and connect it to the data and systems it needs.</p><span class="more">Learn more <span class="arw">→</span></span></a>
     </div>
   </div>
 </section>
@@ -78,15 +78,7 @@
 </nav>
 
 </main>
-<div class="cta">
-  <div class="wrap">
-    <div>
-      <h2 class="h2">Take AI beyond the PoC.</h2>
-      <p>Talk to us about AI strategy or AI agent development.</p>
-    </div>
-    <a href="../inquiry/" class="btn">Contact <span class="arw">→</span></a>
-  </div>
-</div>
+{{cta}}
 {{footer}}
 
 <script src="../../../assets/js/site.js?v={{js_version}}" defer></script>

@@ -353,7 +353,7 @@ a {
 }
 .kinetic {
   margin: 28px 0 40px;
-  font-size: clamp(44px, 7.4vw, 108px);
+  font-size: min(8.9vw, max(44px, 7.4vw), 108px);
   font-weight: 700;
   line-height: 1.14;
   letter-spacing: 0.01em;
@@ -409,7 +409,7 @@ a {
   }
 }
 html[lang="en"] .kinetic {
-  font-size: clamp(30px, 5vw, 72px);
+  font-size: min(7.3vw, max(30px, 5vw), 72px);
   line-height: 1.12;
 }
 @media (max-width: 640px) {
