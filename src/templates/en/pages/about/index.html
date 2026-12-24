@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company | {{brand}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Company profile, business and leadership of {{brand}} Inc.">
+<meta name="theme-color" content="#051C2C">
+
+<link rel="canonical" href="https://www.oltraiz.com/en/pages/about/">
+<link rel="alternate" hreflang="ja" href="https://www.oltraiz.com/pages/about/">
+<link rel="alternate" hreflang="en" href="https://www.oltraiz.com/en/pages/about/">
+<link rel="alternate" hreflang="x-default" href="https://www.oltraiz.com/pages/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{brand}}">
+<meta property="og:url" content="https://www.oltraiz.com/en/pages/about/">
+<meta property="og:image" content="https://www.oltraiz.com/assets/img/og.jpg">
+<meta property="og:description" content="Company profile, business and leadership of {{brand}} Inc.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/icons/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../../assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<link rel="preload" as="image" href="../../../assets/img/hero-1600.webp" type="image/webp" media="(min-width:801px)"><link rel="preload" as="image" href="../../../assets/img/hero-960.webp" type="image/webp" media="(max-width:800px)">
+<link rel="stylesheet" href="../../../assets/css/site.css?v={{css_version}}">
+
+</head>
+<body>
+{{header}}
+<main id="main">
+
+<div class="phero">
+  <div class="wrap">
+    <div class="crumb"><a href="../../">Home</a> ／ Company</div>
+    <div class="eyebrow">Company</div>
+    <h1 class="h1">A team of <br>AI practitioners.</h1>
+    <p class="lead">Not just drawing the plan, and not just building it, but using AI to actually change the business. With development speed and a hands-on approach, we bring strategy and implementation together to make your AI initiatives succeed.</p>
+  </div>
+</div>
+
+<section class="sec" id="profile">
+  <div class="wrap co-grid">
+    <div><div class="eyebrow">Profile</div><h2 class="h2">Company profile</h2></div>
+    <dl class="tbl">
+      <div><dt>Company</dt><dd>{{brand}} Inc.</dd></div>
+      <div><dt>Representative Director</dt><dd>{{director}}</dd></div>
+      <div><dt>Established</dt><dd>{{date_en}}</dd></div>
+      <div><dt>Business</dt><dd>Business transformation / AI product development and deployment</dd></div>
+
+      <div><dt>Address</dt><dd>{{address_en}} {{postal}}, Japan</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec soft" id="business">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Business</div><h2 class="h2">What we do</h2></div>
+      <p>We provide professional services in consulting and development.</p>
+    </div>
+    <div class="biz biz2">
+      <a href="../services/#consulting" class="biz-card"><div class="k">CONSULTING</div><h3 class="h3">AI Strategy Consulting</h3><p>Overall design for AI-driven transformation, guardrail design, and AI talent and organization design.</p><span class="more">Learn more <span class="arw">→</span></span></a>
+      <a href="../services/#engineering" class="biz-card"><div class="k">ENGINEERING</div><h3 class="h3">AI Agent Development</h3><p>From full-custom development and rapid low-code builds to integration with core systems.</p><span class="more">Learn more <span class="arw">→</span></span></a>
+    </div>
+  </div>
+</section>
+
+
+
+<nav class="next">
+  <a href="../news/"><small>← BACK</small><b>News</b></a>
+  <a href="../inquiry/"><small>NEXT →</small><b>Contact</b></a>
+</nav>
+
+</main>
+<div class="cta">
+  <div class="wrap">
+    <div>
+      <h2 class="h2">Take AI beyond the PoC.</h2>
+      <p>Talk to us about AI strategy or AI agent development.</p>
+    </div>
+    <a href="../inquiry/" class="btn">Contact <span class="arw">→</span></a>
+  </div>
+</div>
+{{footer}}
+
+<script src="../../../assets/js/site.js?v={{js_version}}" defer></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お問い合わせ | {{brand}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="AI戦略、AIエージェント開発のご相談など、{{kana}}へのお問い合わせはこちらから。">
+<meta name="theme-color" content="#051C2C">
+
+<link rel="canonical" href="https://www.oltraiz.com/pages/inquiry/">
+<link rel="alternate" hreflang="ja" href="https://www.oltraiz.com/pages/inquiry/">
+<link rel="alternate" hreflang="en" href="https://www.oltraiz.com/en/pages/inquiry/">
+<link rel="alternate" hreflang="x-default" href="https://www.oltraiz.com/pages/inquiry/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{brand}}">
+<meta property="og:url" content="https://www.oltraiz.com/pages/inquiry/">
+<meta property="og:image" content="https://www.oltraiz.com/assets/img/og.jpg">
+<meta property="og:description" content="AI戦略、AIエージェント開発のご相談など、{{kana}}へのお問い合わせはこちらから。">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icons/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<link rel="preload" as="image" href="../../assets/img/hero-1600.webp" type="image/webp" media="(min-width:801px)"><link rel="preload" as="image" href="../../assets/img/hero-960.webp" type="image/webp" media="(max-width:800px)">
+<link rel="stylesheet" href="../../assets/css/site.css?v={{css_version}}">
+
+</head>
+<body>
+{{header}}
+<main id="main">
+
+<div class="phero">
+  <div class="wrap">
+    <div class="crumb"><a href="../../">ホーム</a> ／ お問い合わせ</div>
+    <div class="eyebrow">Contact</div>
+    <h1 class="h1">お問い合わせ</h1>
+    <p class="lead">AI戦略のご相談、AIエージェント開発のご依頼など、お気軽にお問い合わせください。</p>
+  </div>
+</div>
+
+<section class="sec soft">
+  <div class="wrap contact">
+    <aside>
+      <h2 class="h3">お問い合わせフォーム</h2>
+      <p>必要事項をご入力のうえ、送信してください。通常、2〜3営業日以内にご返信いたします。</p>
+      <dl>
+        <div><dt>所在地</dt><dd>〒{{postal}}<br>{{region}}{{city}}{{street}}</dd></div>
+      </dl>
+    </aside>
+
+    <div class="form" id="formBox">
+      <!-- 送信先は現行サイトと同じ Formspree。項目名（name 属性）も現行サイトに合わせている -->
+      <form id="contactForm" action="{{form}}" method="POST">
+        <input type="hidden" name="_subject" value="【{{brand}}】お問い合わせがありました">
+        <input type="hidden" name="_next" value="https://www.oltraiz.com/pages/inquiry/thanks.html">
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="two">
+          <div class="field"><label for="last-name">姓 <span class="req">必須</span></label><input type="text" id="last-name" name="姓" required autocomplete="family-name" placeholder="山田"></div>
+          <div class="field"><label for="first-name">名 <span class="req">必須</span></label><input type="text" id="first-name" name="名" required autocomplete="given-name" placeholder="太郎"></div>
+        </div>
+        <div class="field"><label for="company">会社名 <span class="opt">任意</span></label><input type="text" id="company" name="会社名" autocomplete="organization" placeholder="株式会社〇〇"></div>
+        <div class="two">
+          <div class="field"><label for="email">メールアドレス <span class="req">必須</span></label><input type="email" id="email" name="email" required autocomplete="email" placeholder="example@company.co.jp"></div>
+          <div class="field"><label for="phone">電話番号 <span class="opt">任意</span></label><input type="tel" id="phone" name="電話番号" autocomplete="tel" placeholder="03-1234-5678"></div>
+        </div>
+        <div class="field">
+          <div class="lbl">お問い合わせ種別 <span class="req">必須</span></div>
+          <div class="radios">
+            <label><input type="radio" name="お問い合わせ種別" value="サービスに関するお問い合わせ" required> サービスに関するお問い合わせ</label>
+            <label><input type="radio" name="お問い合わせ種別" value="AI・DXに関するご相談"> AI・DXに関するご相談</label>
+            <label><input type="radio" name="お問い合わせ種別" value="パートナーシップ・協業について"> パートナーシップ・協業について</label>
+            <label><input type="radio" name="お問い合わせ種別" value="採用に関するお問い合わせ"> 採用に関するお問い合わせ</label>
+            <label><input type="radio" name="お問い合わせ種別" value="取材・メディア掲載について"> 取材・メディア掲載について</label>
+            <label><input type="radio" name="お問い合わせ種別" value="その他"> その他</label>
+          </div>
+        </div>
+        <div class="field"><label for="message">お問い合わせ内容 <span class="req">必須</span></label><textarea id="message" name="お問い合わせ内容" required placeholder="お問い合わせ内容をご記入ください"></textarea></div>
+        <label class="consent"><input type="checkbox" id="f-agree" required> <span><a href="../privacy/">プライバシーポリシー</a>に同意のうえ送信する</span></label>
+        <button type="submit" class="btn btn-blue" id="f-submit" disabled>送信する <span class="arw">→</span></button>
+        <p class="form-note">通常、2〜3営業日以内にご返信いたします。</p>
+      </form>
+      <div class="done">
+        <h2 class="h2">送信内容の見本です</h2>
+        <p>共有リンク版のため、実際には送信していません。<br>公開サイトでは送信後、お礼ページに移動します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+{{footer}}
+
+<script src="../../assets/js/site.js?v={{js_version}}" defer></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | {{brand}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Contact {{brand}} about AI strategy or AI agent development.">
+<meta name="theme-color" content="#051C2C">
+
+<link rel="canonical" href="https://www.oltraiz.com/en/pages/inquiry/">
+<link rel="alternate" hreflang="ja" href="https://www.oltraiz.com/pages/inquiry/">
+<link rel="alternate" hreflang="en" href="https://www.oltraiz.com/en/pages/inquiry/">
+<link rel="alternate" hreflang="x-default" href="https://www.oltraiz.com/pages/inquiry/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{brand}}">
+<meta property="og:url" content="https://www.oltraiz.com/en/pages/inquiry/">
+<meta property="og:image" content="https://www.oltraiz.com/assets/img/og.jpg">
+<meta property="og:description" content="Contact {{brand}} about AI strategy or AI agent development.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/icons/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../../assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<link rel="preload" as="image" href="../../../assets/img/hero-1600.webp" type="image/webp" media="(min-width:801px)"><link rel="preload" as="image" href="../../../assets/img/hero-960.webp" type="image/webp" media="(max-width:800px)">
+<link rel="stylesheet" href="../../../assets/css/site.css?v={{css_version}}">
+
+</head>
+<body>
+{{header}}
+<main id="main">
+
+<div class="phero">
+  <div class="wrap">
+    <div class="crumb"><a href="../../">Home</a> ／ Contact</div>
+    <div class="eyebrow">Contact</div>
+    <h1 class="h1">Contact</h1>
+    <p class="lead">For AI strategy, AI agent development or anything else, we would be glad to hear from you.</p>
+  </div>
+</div>
+
+<section class="sec soft">
+  <div class="wrap contact">
+    <aside>
+      <h2 class="h3">Contact form</h2>
+      <p>Fill in the form and send it to us. We usually reply within two to three business days.</p>
+      <dl>
+        <div><dt>Address</dt><dd>{{address_en}} {{postal}}, Japan</dd></div>
+      </dl>
+    </aside>
+
+    <div class="form" id="formBox">
+      <!-- 送信先・項目名は現行サイトの英語版フォーム（/en/pages/inquiry/）と同じ -->
+      <form id="contactForm" action="{{form}}" method="POST">
+        <input type="hidden" name="_subject" value="[{{brand}}] New Inquiry">
+        <input type="hidden" name="_next" value="https://www.oltraiz.com/en/pages/inquiry/thanks.html">
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="two">
+          <div class="field"><label for="last-name">Last name <span class="req">Required</span></label><input type="text" id="last-name" name="Last Name" required autocomplete="family-name" placeholder="Smith"></div>
+          <div class="field"><label for="first-name">First name <span class="req">Required</span></label><input type="text" id="first-name" name="First Name" required autocomplete="given-name" placeholder="Alex"></div>
+        </div>
+        <div class="field"><label for="company">Company <span class="opt">Optional</span></label><input type="text" id="company" name="Company" autocomplete="organization" placeholder="Example Inc."></div>
+        <div class="two">
+          <div class="field"><label for="email">Email <span class="req">Required</span></label><input type="email" id="email" name="email" required autocomplete="email" placeholder="name@company.com"></div>
+          <div class="field"><label for="phone">Phone <span class="opt">Optional</span></label><input type="tel" id="phone" name="Phone Number" autocomplete="tel" placeholder="+81 3-1234-5678"></div>
+        </div>
+        <div class="field">
+          <div class="lbl">Inquiry type <span class="req">Required</span></div>
+          <div class="radios">
+            <label><input type="radio" name="Inquiry Type" value="Service Inquiry" required> Service Inquiry</label>
+            <label><input type="radio" name="Inquiry Type" value="AI/DX Consultation"> AI/DX Consultation</label>
+            <label><input type="radio" name="Inquiry Type" value="Partnership/Collaboration"> Partnership/Collaboration</label>
+            <label><input type="radio" name="Inquiry Type" value="Career/Recruitment"> Career/Recruitment</label>
+            <label><input type="radio" name="Inquiry Type" value="Media/Press Inquiry"> Media/Press Inquiry</label>
+            <label><input type="radio" name="Inquiry Type" value="Other"> Other</label>
+          </div>
+        </div>
+        <div class="field"><label for="message">Message <span class="req">Required</span></label><textarea id="message" name="Message" required placeholder="Tell us about your inquiry"></textarea></div>
+        <label class="consent"><input type="checkbox" id="f-agree" required> <span>I agree to the <a href="../privacy/">Privacy Policy</a></span></label>
+        <button type="submit" class="btn btn-blue" id="f-submit" disabled>Send <span class="arw">→</span></button>
+        <p class="form-note">We usually reply within two to three business days.</p>
+      </form>
+      <div class="done">
+        <h2 class="h2">This is a preview</h2>
+        <p>Nothing was sent from this shared link.<br>On the live site, you will be taken to a thank-you page after sending.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+{{footer}}
+
+<script src="../../../assets/js/site.js?v={{js_version}}" defer></script>
+</body>
+</html>

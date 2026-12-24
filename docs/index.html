@@ -1,78 +1,144 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>oltraiz</title>
-  <style>
-    body {
-      min-height: 100vh;
-      min-height: 100svh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      color: #171715;
-      background: #faf9f6;
-    }
-    h1 {
-      margin: 0;
-      font: 600 clamp(2.6rem, 12vw, 8rem) / 1 ui-monospace, Menlo, Consolas, monospace;
-      letter-spacing: -0.04em;
-      white-space: pre;
-    }
-    #accent { color: #315BC6; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>株式会社Oltraiz | Oltraiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="オルトライズは、AI戦略立案とAIプロダクト開発を一体で提供し、大企業の業務変革を短期間で本番実装まで導くAIネイティブ企業です。">
+<meta name="theme-color" content="#051C2C">
+
+<link rel="canonical" href="https://www.oltraiz.com/">
+<link rel="alternate" hreflang="ja" href="https://www.oltraiz.com/">
+<link rel="alternate" hreflang="en" href="https://www.oltraiz.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.oltraiz.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oltraiz">
+<meta property="og:url" content="https://www.oltraiz.com/">
+<meta property="og:image" content="https://www.oltraiz.com/assets/img/og.jpg">
+<meta property="og:description" content="オルトライズは、AI戦略立案とAIプロダクト開発を一体で提供し、大企業の業務変革を短期間で本番実装まで導くAIネイティブ企業です。">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icons/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preload" as="image" href="assets/img/hero-1600.webp" type="image/webp" media="(min-width:801px)"><link rel="preload" as="image" href="assets/img/hero-960.webp" type="image/webp" media="(max-width:800px)">
+<link rel="stylesheet" href="assets/css/site.css?v=7e9cb1bb">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "株式会社Oltraiz", "alternateName": "Oltraiz", "url": "https://www.oltraiz.com/", "logo": "https://www.oltraiz.com/assets/icons/icon-512.png", "address": {"@type": "PostalAddress", "postalCode": "100-0004", "addressRegion": "東京都", "addressLocality": "千代田区", "streetAddress": "大手町1-6-1 大手町ビル SPACES大手町", "addressCountry": "JP"}}</script>
 </head>
 <body>
-  <main>
-    <h1 aria-label="oltraiz"><span id="wordmark" aria-hidden="true">oltr<span id="accent">aiz</span></span></h1>
-  </main>
-  <script>
-    (() => {
-      const wordmark = document.querySelector('#wordmark');
-      const name = wordmark.textContent;
-      const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-      if (motion.matches) return;
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="./" class="logo" aria-label="Oltraiz トップ"><img src="./assets/img/logo-white.svg" alt="Oltraiz" width="128" height="24"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="pages/services/">サービス</a>
+      <a href="pages/news/">お知らせ</a>
+      <a href="pages/about/">会社情報</a>
+      <span class="lang" aria-label="Language"><b aria-current="true">JP</b><i>/</i><a href="en/" lang="en" hreflang="en">EN</a></span>
+      <a href="pages/inquiry/" class="btn btn-blue">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
 
-      const prefix = wordmark.firstChild;
-      const accent = document.querySelector('#accent');
-      const split = prefix.length;
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div class="eyebrow">AI-Native Strategy &amp; Engineering</div>
+    <h1 class="kinetic" aria-label="経営に効く。組織が変わる。AI変革を。">
+      <span class="ln"><span class="in">経営に効く。</span></span>
+      <span class="ln"><span class="in">組織が変わる。</span></span>
+      <span class="ln"><span class="in"><em>AI変革を。</em></span></span>
+    </h1>
+    <div class="hero-foot">
+      <div>
+        <p class="sub">AIネイティブな働き方と環境を、あらゆる組織へ。</p>
+        <p class="lead">人が、本質的な仕事に集中できるように。業務の見直しからAIプロダクトの開発・導入まで、ひとつのチームで支援します。</p>
+      </div>
+      <div class="ctas">
+        <a href="pages/inquiry/" class="btn btn-blue">ご相談はこちら <span class="arw">→</span></a>
+        <a href="pages/services/" class="btn btn-line">サービスを見る <span class="arw">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
 
-      function render(text) {
-        prefix.data = text.slice(0, split);
-        accent.textContent = text.slice(split);
-      }
+<section class="sec" id="position">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Why Oltraiz</div><h2 class="h2">戦略と実装の「間」を、<br>ひとつのチームで埋める。</h2></div>
+      <p>戦略・業務への深い踏み込みと、PoCから本番・保守までのAI実装力。この両方を一つのチームで提供できるプレイヤーは、市場にほとんどいません。</p>
+    </div>
+    <div class="gaps3">
+        <div class="gap"><h3 class="h3"><span>01</span>戦略コンサルの限界</h3><p>AIプロダクトの開発経験がなく、実装は他社へ。要件は伝言ゲームで劣化し、PoC止まりになりがちです。</p></div>
+        <div class="gap"><h3 class="h3"><span>02</span>AIベンダー・SIerの限界</h3><p>汎用SaaSに業務を合わせる、あるいは人月契約ゆえ効率化の果実がベンダーに残る。組織・ルールの変革までは踏み込みません。</p></div>
+        <div class="gap us"><h3 class="h3"><span>03</span>オルトライズ</h3><p>戦略コンサル兼エンジニアが、構想から本番アーキテクチャまで一気通貫で担い、PoCから本番活用への跳躍を支援します。</p></div>
+    </div>
+  </div>
+</section>
 
-      const alphabet = 'abcdefghijklmnopqrstuvwxyz';
-      const step = 105;
-      const scrambleFor = 290;
-      const refresh = 42;
-      let start = null;
-      let previousTick = -1;
-      render(' '.repeat(name.length));
+<section class="sec dark" id="value">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Who We Are</div><h2 class="h2">高度な専門性と、貴社業務への適合。</h2></div>
+      <p>「AI実践のプロフェッショナル集団」として、開発スピードの速さと実践主義を強みに、戦略と実装の両輪でお客様のAI活用を成功に導きます。</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><span class="no">01</span><div class="k">STRATEGY</div><h3 class="h3">AI駆動の戦略・組織・ルールまで一貫して設計</h3><p>AIによる変革を実現するための戦略・組織・ルールを、構想段階から一貫して設計します。</p></div>
+      <div class="pillar"><span class="no">02</span><div class="k">BUSINESS FIT</div><h3 class="h3">業務をAIに合わせるのではなく、AIを業務に合わせる</h3><p>汎用的なAIではなく、企業固有の業務にカスタマイズしたAIを開発・提供します。</p></div>
+      <div class="pillar"><span class="no">03</span><div class="k">DELIVERY</div><h3 class="h3">戦略コンサル × AIエンジニアの両利きの人材</h3><p>戦略と技術の両方を担う人材が支援するため、要件の意図が劣化せず実装まで直結します。</p></div>
+      <div class="pillar"><span class="no">04</span><div class="k">EXPERTISE</div><h3 class="h3">ワールドクラスの戦略コンサルとAI技術力</h3><p>外資戦略ファームと世界水準の技術者の知見を詰め込んだ機能を提供・カスタマイズします。</p></div>
+    </div>
+  </div>
+</section>
 
-      function draw(now) {
-        if (start === null) start = now;
-        const elapsed = now - start;
-        if (motion.matches || elapsed >= (name.length - 1) * step + scrambleFor) {
-          render(name);
-          return;
-        }
-        const tick = Math.floor(elapsed / refresh);
-        if (tick !== previousTick) {
-          previousTick = tick;
-          render(Array.from(name, (letter, index) => {
-            const age = elapsed - index * step;
-            if (age < 0) return ' ';
-            if (age >= scrambleFor) return letter;
-            const choices = alphabet.replace(letter, '');
-            return choices[Math.floor(Math.random() * choices.length)];
-          }).join(''));
-        }
-        requestAnimationFrame(draw);
-      }
-      requestAnimationFrame(draw);
-    })();
-  </script>
+
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">News</div>
+        <h2 class="h2">お知らせ</h2>
+      </div>
+      <p class="ta-r"><a href="pages/news/" class="more">一覧を見る <span class="arw">→</span></a></p>
+    </div>
+    <div class="news">
+      <a href="pages/news/"><time>2026.10.21</time><span class="cat">NEWS</span><span class="tt">Oltraizのホームページをリニューアルしました</span><span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+<div class="cta">
+  <div class="wrap">
+    <div>
+      <h2 class="h2">AIを、PoCで終わらせない。</h2>
+      <p>AI戦略、AIエージェント開発について、お気軽にご相談ください。</p>
+    </div>
+    <a href="pages/inquiry/" class="btn">お問い合わせ <span class="arw">→</span></a>
+  </div>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><img src="./assets/img/logo-white.svg" alt="Oltraiz" width="128" height="24"><p>AI戦略立案とAIプロダクト開発を一体で提供する<br>AIネイティブ企業</p></div>
+      <div><h5>SERVICES</h5><ul><li><a href="pages/services/#consulting">AI戦略コンサルティング</a></li>
+        <li><a href="pages/services/#engineering">AIエージェント開発</a></li></ul></div>
+      <div><h5>ABOUT</h5><ul><li><a href="pages/news/">お知らせ</a></li></ul></div>
+      <div><h5>COMPANY</h5><ul><li><a href="pages/about/">会社情報</a></li>
+        <li><a href="pages/inquiry/">お問い合わせ</a></li>
+        <li><a href="pages/privacy/">プライバシーポリシー</a></li></ul></div>
+    </div>
+    <div class="copy">© 2026 Oltraiz Inc.</div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js?v=02590f99" defer></script>
 </body>
 </html>
