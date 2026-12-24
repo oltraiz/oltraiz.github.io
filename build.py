@@ -58,7 +58,14 @@ def generate():
         values[ext + "_version"] = hashlib.sha256(content.encode()).hexdigest()[:8]
 
     parts = SRC / "partials"
-    yield DOCS / "assets/img/logo-white.svg", render(read(parts / "logo.svg"), values)
+    logo = read(parts / "logo.svg")
+    for variant, ink, accent in (
+        ("white", "#ffffff", "#829ff0"),
+        ("black", "#000000", "#5579e9"),
+    ):
+        yield DOCS / f"assets/img/logo-{variant}.svg", render(
+            logo, dict(values, ink=ink, accent=accent)
+        )
     # Keep legacy product URLs working in both languages.
     redirect = read(parts / "redirect.html")
     for prefix, lang in (("", "ja"), ("en/", "en")):

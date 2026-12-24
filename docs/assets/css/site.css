@@ -1,5 +1,5 @@
 :root {
-  --hero: url(../img/hero-1600.jpg);
+  --hero: url(../img/horizon-desktop.webp);
   --navy: #051c2c;
   --navy-2: #0b2440;
   --ink: #0e1a26;
@@ -115,7 +115,7 @@ a {
   width: 100%;
 }
 .hdr .logo img {
-  height: 20px;
+  height: 24px;
   width: auto;
 }
 .nav {
@@ -259,7 +259,7 @@ a {
   align-items: center;
 }
 .phero {
-  background: var(--navy) var(--hero) right 30% / cover no-repeat;
+  background: var(--navy) var(--hero) right 43% / cover no-repeat;
   position: relative;
   color: #c4d2e0;
   padding: 72px 0 64px;
@@ -350,6 +350,42 @@ a {
 }
 .hero .wrap {
   position: relative;
+}
+.hero.horizon {
+  background: #020919;
+  isolation: isolate;
+}
+.horizon::before,
+.horizon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.horizon::before {
+  background: var(--hero) center / 100% 100% no-repeat;
+}
+.horizon::after {
+  background: linear-gradient(90deg, #020914e6, #02091485 44%, transparent 76%),
+    linear-gradient(transparent 60%, #020b18bb);
+}
+@media (max-width: 719px) {
+  :root {
+    --hero: url(../img/horizon-mobile.webp);
+  }
+}
+@media (max-width: 620px) {
+  .horizon::after {
+    background: linear-gradient(#02122822, #02122866 50%, #020914ed 76%);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .horizon::before {
+    animation: horizon-drift 14s ease-in-out infinite alternate;
+  }
+}
+@keyframes horizon-drift {
+  to { transform: scale(1.065) translateX(-1%); }
 }
 .kinetic {
   margin: 28px 0 40px;
@@ -729,7 +765,7 @@ footer {
   gap: 40px;
 }
 .ft img {
-  height: 20px;
+  height: 24px;
   width: auto;
   margin-bottom: 16px;
 }
@@ -821,7 +857,7 @@ footer {
 .nfeat .th {
   position: relative;
   min-height: 240px;
-  background: var(--navy) var(--hero) right 40% / cover;
+  background: var(--navy) var(--hero) right 43% / cover;
 }
 .nfeat .th::before {
   content: "";
@@ -1237,26 +1273,5 @@ footer {
   html[lang="en"] .h1 br,
   html[lang="en"] .h2 br {
     display: none;
-  }
-}
-@supports (background-image: image-set(url(a.webp) type("image/webp"))) {
-  :root {
-    --hero: image-set(
-      url(../img/hero-1600.webp) type("image/webp"),
-      url(../img/hero-1600.jpg) type("image/jpeg")
-    );
-  }
-}
-@media (max-width: 800px) {
-  :root {
-    --hero: url(../img/hero-960.jpg);
-  }
-  @supports (background-image: image-set(url(a.webp) type("image/webp"))) {
-    :root {
-      --hero: image-set(
-        url(../img/hero-960.webp) type("image/webp"),
-        url(../img/hero-960.jpg) type("image/jpeg")
-      );
-    }
   }
 }
